@@ -1,13 +1,12 @@
 ## Contents
-## Table of Contents
 
 - [Introduction](#introduction)
 - [Research Methodology](Research-Methodology)
 - [Literature Review](Literature-Review)
 - [Background Information](Background-Information)
 - [Physical Testbed and Digital Twin](Physical-Testbed-and-Digital-Twin)
-  - [Testbed Creation](Physical-Testbed-and-Digital-Twin#testbed-creation)
-  - [Digital Twin](Physical-Testbed-and-Digital-Twin#digital-twin)
+  * [Testbed Creation](Physical-Testbed-and-Digital-Twin#testbed-creation)
+  * [Digital Twin](Physical-Testbed-and-Digital-Twin#digital-twin)
 - [Data Collection and Transfer](Data-Collection-and-Transfer)
   - [Sensors](Data-Collection-and-Transfer#sensors)
   - [Data Transfer](Data-Collection-and-Transfer#data-transfer)
