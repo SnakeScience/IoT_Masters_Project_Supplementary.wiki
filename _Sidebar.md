@@ -14,6 +14,8 @@
 - [Predictive Maintenance Model](Predictive-Maintenance-Model)
   - [Machine Learning](Predictive-Maintenance-Model#machine-learning)
   - [Data Analysis](Predictive-Maintenance-Model#data-analysis)
+- [Verification and Validation](Verification-and-Validation)
+- [Critical Appraisal and Reflection](Critical-Appraisal-and-Reflection)
 - [Conclusion](Conclusion)
 - [References](References)
 - [Appendices](Appendices)
