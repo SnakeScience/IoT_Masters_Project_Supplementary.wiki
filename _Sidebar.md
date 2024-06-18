@@ -1,4 +1,4 @@
-## Table of Contents
+## Contents
 * [Introduction](Introduction)
 * [Methodology](Methodology)
 * [Results](Results)
