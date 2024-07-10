@@ -1,7 +1,7 @@
-## Datasheets
+# Datasheets
 ***
 
-## Sensors
+# Sensors
 
 ***
 
@@ -9,6 +9,6 @@
 
 ***
 
-## Mechanical Components 
+### Mechanical Components 
 
 ***
