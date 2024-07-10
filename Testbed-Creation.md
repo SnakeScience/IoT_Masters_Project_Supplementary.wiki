@@ -7,7 +7,7 @@ Wooden Structure
 
 3D Printed Parts- Cura : Ender 3 : PLA
 
-###Components
+### Components
 * DC motor
 * PWM Controller
 * GT2 Drive Pulleys
@@ -15,7 +15,7 @@ Wooden Structure
 * 12mm Shaft
 * 2 bolt flange bearings
 
-###Bearing Conditions
+### Bearing Conditions
 
 -Normal
 
