@@ -1,4 +1,4 @@
-### Inserting Data
+## Inserting Data
 
 ### MQTT
 
@@ -11,7 +11,7 @@
 ### Influx DB
 - Python Code
 
-### Pulling Data
+## Pulling Data
 
 - Matlab Code
 - Python Code
