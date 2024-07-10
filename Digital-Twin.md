@@ -2,6 +2,8 @@
 
 ### Matlab 
 
+### Simulink
+
 ### Bearing frequencies
 
 Ball Pass Frequency Outer Race (BPFO) :
