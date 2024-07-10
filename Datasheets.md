@@ -33,4 +33,6 @@ https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-b-plus-product-brief.pdf
 
 ## Mechanical Components 
 
-### 12mm Ball Bearing
+### Ball Bearing (UC201)
+
+https://eshop.ntn-snr.com/en/product/UC201-08G2L3-SNR/UC-201-08-G2-L3
