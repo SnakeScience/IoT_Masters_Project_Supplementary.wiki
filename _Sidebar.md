@@ -10,8 +10,10 @@
 - [Literature Review](literature-review)
 - [Background Information](background-information)
 <summary> [Physical Testbed and Digital Twin](physical-testbed-and-digital-twin)</summary>
+<br>
   - [Testbed Creation](testbed-creation)
   - [Digital Twin](digital-twin)
+</details>
 - [Data Collection and Transfer](data-collection-and-transfer)
   - [Sensors](sensors)
   - [Data Transfer](data-transfer)
