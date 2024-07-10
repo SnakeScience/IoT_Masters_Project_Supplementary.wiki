@@ -9,7 +9,7 @@
 - [Research Methodology](research-methodology)
 - [Literature Review](literature-review)
 - [Background Information](background-information)
-- [Physical Testbed and Digital Twin](physical-testbed-and-digital-twin)
+<summary> [Physical Testbed and Digital Twin](physical-testbed-and-digital-twin)</summary>
   - [Testbed Creation](testbed-creation)
   - [Digital Twin](digital-twin)
 - [Data Collection and Transfer](data-collection-and-transfer)
