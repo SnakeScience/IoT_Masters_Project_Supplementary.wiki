@@ -1,5 +1,5 @@
 
-![q412pfh4ovi5akqi2oag49k2ih](https://github.com/SnakeScience/IoT_Masters_Project_Supplementary/assets/44318361/ae2a3f87-1eda-478d-89a4-7c4121afc51a)
+![q412pfh4ovi5akqi2oag49k2ih](https://github.com/SnakeScience/IoT_Masters_Project_Supplementary/assets/44318361/a0578054-719b-4292-bfba-e6edd7d82f82)
 
 ## Contents
 
