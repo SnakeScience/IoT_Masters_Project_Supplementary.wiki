@@ -3,11 +3,9 @@ Find here brief data descriptions and links to datasheets for the components and
 
 
 
-## Sensors
+## Sensors 
 
-> 
-
-### MAX4466
+>### MAX4466
 ### DS18b20
 ### A3144
 
