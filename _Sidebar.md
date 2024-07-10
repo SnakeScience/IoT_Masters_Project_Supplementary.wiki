@@ -14,7 +14,7 @@
   - [Digital Twin](digital-twin)
 - [Data Collection and Transfer](data-collection-and-transfer)
   - [Sensors](sensors)
-  - [Data Transfer](data-transfer)
+  - [Data Transfer & Storage](data-transfer-&-storage)
 - [Predictive Maintenance Model](predictive-maintenance-model)
   - [Data Analysis](data-analysis)  
   - [Machine Learning](machine-learning)
