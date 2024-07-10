@@ -5,7 +5,7 @@ Find here brief data descriptions and links to datasheets for the components and
 
 ## Sensors 
 
-#### MAX4466 (Electret Microphone Amplifier Breakout Board)
+###### MAX4466 (Electret Microphone Amplifier Breakout Board)
 https://cdn-shop.adafruit.com/datasheets/MAX4465-MAX4469.pdf
 
 #### LSM9DS1 (9 Degrees of Freedom IMU)
