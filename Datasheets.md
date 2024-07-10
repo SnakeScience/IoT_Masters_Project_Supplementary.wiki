@@ -23,8 +23,13 @@ https://www.elecrow.com/download/A3141-2-3-4-Datasheet.pdf
 ### Arduino Nano BLE 33
 https://docs.arduino.cc/resources/datasheets/ABX00030-datasheet.pdf
 
-### D1 Mini ESP8622
+### D1 Mini ESP8266
+
+https://www.wemos.cc/en/latest/d1/d1_mini.html
+
 ### Raspberry Pi 3B
+
+https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-b-plus-product-brief.pdf
 
 ## Mechanical Components 
 
