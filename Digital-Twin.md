@@ -4,12 +4,25 @@
 
 Bearing frequencies
 
-BPFO : 
+Ball Pass Frequency Outer Race (BPFO) :
 $$
-\text{RPM} \times \left(\frac{N_b}{2}\right) \times \left(1 - \left(\frac{B_d}{P_d}\right) \cos(\beta)\right)
+\text{BPFO} = \frac{n}{2} \times \left(1 + \frac{B_d}{P_d} \cos(\beta)\right) \times \text{RPM}
 $$
 
 
-BPFI : $\sqrt{3x-1}+(1+x)^2$
+Ball Pass Frequency Inner Race (BPFI) : 
+$$
+\text{BPFI} = \frac{n}{2} \times \left(1 - \frac{B_d}{P_d} \cos(\beta)\right) \times \text{RPM}
+$$
 
-BSF : $\sqrt{3x-1}+(1+x)^2$
+
+Fundamental Train Frequency (FTF) : 
+$$
+\text{FTF} = \frac{1}{2} \times \left(1 - \frac{B_d}{P_d} \cos(\beta)\right) \times \text{RPM}
+$$
+
+
+Ball Spin Frequency (BSF) : 
+$$
+\text{FTF} = \frac{1}{2} \times \left(1 - \frac{B_d}{P_d} \cos(\beta)\right) \times \text{RPM}
+$$
