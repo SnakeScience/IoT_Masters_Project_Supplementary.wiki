@@ -9,6 +9,6 @@
 - [System Life Cycle](system-life-cycle)
 - [Dashboard](dashboard)
 - [Issues](issues)
-- [Critical Appraisal and Reflection](critical-appraisal-and-reflection)
+- [Critical Appraisal of Project](critical-appraisal-of-project)
 - [References](references)
 - [Datasheets](datasheets)
