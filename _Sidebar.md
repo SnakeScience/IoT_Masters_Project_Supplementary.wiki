@@ -8,7 +8,7 @@
 - [In‐Depth Context & Literature](in-depth-context-&-literature)
 - [System Life Cycle](system-life-cycle)
 - [Dashboard](dashboard)
-- [Issues](issues)
+- [Ethical, Social and Sustainable Issues](issues)
 - [Critical Appraisal of Project](critical-appraisal-of-project)
 - [References](references)
 - [Datasheets](datasheets)
