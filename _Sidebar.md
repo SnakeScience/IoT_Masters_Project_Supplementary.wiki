@@ -8,7 +8,7 @@
 - [In-Depth Context & Literature](context-literature)
 - [System Life Cycle](system-life-cycle)
 - [Dashboard](dashboard)
-- [Issues] (issues)
+- [Issues](issues)
 - [Critical Appraisal and Reflection](critical-appraisal-and-reflection)
 - [References](references)
 - [Datasheets](datasheets)
