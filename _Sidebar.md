@@ -7,7 +7,7 @@
 
 - [Background Information](background-information)
 - [Physical Testbed and Digital Twin](physical-testbed-and-digital-twin)
-- [Verification and Validation](verification-and-validation)
+- [System Life Cycle](system-life-cycle)
 - [Dashboard](dashboard)
 - [Critical Appraisal and Reflection](critical-appraisal-and-reflection)
 - [References](references)
