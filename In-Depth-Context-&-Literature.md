@@ -5,6 +5,7 @@ Bearings are used within every form of heavy-duty machinery to provide smooth ro
 An average bearing will consist of an inner and outer casing, rolling elements, and a roller cage. The traditional way to perform fault detection is with the use of a vibration sensing unit. When placed on or around the target bearing, this instrument will sample vibration data and display a Fast Fourier Transform (FFT) for the key frequencies detected. This process requires an expert who can understand the characteristics of various bearing failure types.
 
 An easier process to compare is calculating the key failure frequencies for each bearing. The calculations, which are shown below, where BPFO is the outer casing and BPFI is the inner casing, output a constant key frequency based on the bearing attributes and its rotational speed.
+
 <img width="452" alt="Picture 1" src="https://github.com/user-attachments/assets/0919706f-3598-4577-b4a3-f664fb528684">
 
 Through the development of machine learning models, it is becoming easier and more efficient to create a model that can classify a bearing fault from recorded bearing data. This process can provide users with a manner to detect early-stage bearing faults well before they become an issue.
