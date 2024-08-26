@@ -1,4 +1,1 @@
-Welcome to the IoT_Masters_Project wiki!
-
-MAX 2400 Words 
-
+This study aims to develop a digital twin system to generate synthetic data based on bearing fault types and to classify said data to provide diagnosis predictions. Bearing data will be initially sampled as audio from a real-world testbed and converted into MEL spectrograms. The digital twin will be powered by variational neural networks, which learn the key features of the input data and can synthesize data for unseen inputs. This is useful due to the low volume of data that has been recorded for the testing.
