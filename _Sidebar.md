@@ -4,7 +4,7 @@
 </div>
 
 ## Contents
-
+- [Home](home)
 - [In‐Depth Context & Literature](in-depth-context-&-literature)
 - [System Life Cycle](system-life-cycle)
 - [Dashboard](dashboard)
