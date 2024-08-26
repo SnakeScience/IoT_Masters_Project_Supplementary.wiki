@@ -1,4 +1,3 @@
-## Critical Appraisal of Project
 
 The key objective within this project was to create a fault detection solution that integrated digital twins and neural networks to generate and classify synthetic data into known fault types. The design and construction of a physical testbed added a level of realism to the project. However, this also introduced challenges to overcome due to sensor and hardware limitations. 
 
