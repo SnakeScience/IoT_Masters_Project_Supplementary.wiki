@@ -44,6 +44,8 @@
 - A MAX4466 Electret microphone is to be used for audio data sampling.
 - The speed will be captured using a A3144 hall effect sensor.
 
+![Picture 5](https://github.com/user-attachments/assets/bef5526b-c0ce-4215-b5dc-28ee8f809334)
+
 ## 1.3. Construction and Setup
 
 ### 1.3.1. Testbed Construction
@@ -58,6 +60,11 @@
 ### 1.3.3. Calibration and Configuration
 
 - The microphone was calibrated by recording samples of audio, converting them into .wav files, and comparing the output.
+
+![Picture 6](https://
+![Picture 7](https://github.com/user-attachments/assets/f9f500ee-4bf0-4322-87ba-a8ea3fe5eaae)
+
+github.com/user-attachments/assets/18f01059-96af-4457-b864-af4fbd0b3b4c)
 
 ## 1.4. Data Collection and Preparation
 
