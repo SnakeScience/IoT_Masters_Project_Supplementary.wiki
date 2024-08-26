@@ -1,5 +1,7 @@
 # System Life Cycle: CRISP-DM
 
+![Picture 4](https://github.com/user-attachments/assets/636de3c8-510e-472d-8d38-f98ace57b075)
+
 ## 1.1. Planning and Requirements
 
 ### 1.1.1. Requirements Gathering
@@ -61,8 +63,10 @@
 
 - The microphone was calibrated by recording samples of audio, converting them into .wav files, and comparing the output.
 
-![Picture 6](https://
-![Picture 7](https://github.com/user-attachments/assets/f9f500ee-4bf0-4322-87ba-a8ea3fe5eaae)
+![Picture 6](https://github.com/user-attachments/assets/5cfe42f4-412d-4020-bc13-305a3783dfb0)
+
+![Picture 7](https://github.com/user-attachments/assets/d3ca9923-b8c0-46c5-bdc7-a71f8c75013c)
+
 
 github.com/user-attachments/assets/18f01059-96af-4457-b864-af4fbd0b3b4c)
 
@@ -80,6 +84,8 @@ github.com/user-attachments/assets/18f01059-96af-4457-b864-af4fbd0b3b4c)
 - The audio file was then converted into a MEL spectrogram image and saved locally.
 - This process was repeated to create datasets for each bearing type across four constant speeds.
 - Exploratory Data Analysis such as FFT and histogram distributions were performed on the collected data to identify trends and confirm the data aligns with theoretical responses for bearing faults.
+
+![Picture 8](https://github.com/user-attachments/assets/c70760a5-b6e5-4fa9-8f78-0c54e034da29)
 
 ## 1.5. Model Development
 
