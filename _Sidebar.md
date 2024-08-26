@@ -6,7 +6,7 @@
 ## Contents
 
 - [In-Depth Context & Literature](context-literature)
-- [System Life Cycle](system-life-cycle)
+- [Project System Life Cycle](project-system-life-cycle)
 - [Dashboard](dashboard)
 - [Issues](issues)
 - [Critical Appraisal of Project](critical-appraisal-of-project)
