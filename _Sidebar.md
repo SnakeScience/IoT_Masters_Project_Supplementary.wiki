@@ -6,7 +6,6 @@
 ## Contents
 
 - [In-Depth Context & Literature](context-literature)
-- [Physical Testbed and Digital Twin](physical-testbed-and-digital-twin)
 - [System Life Cycle](system-life-cycle)
 - [Dashboard](dashboard)
 - [Critical Appraisal and Reflection](critical-appraisal-and-reflection)
