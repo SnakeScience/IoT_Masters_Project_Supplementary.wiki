@@ -63,12 +63,8 @@
 
 - The microphone was calibrated by recording samples of audio, converting them into .wav files, and comparing the output.
 
-![Picture 6](https://github.com/user-attachments/assets/5cfe42f4-412d-4020-bc13-305a3783dfb0)
+<img width="452" alt="Picture 10" src="https://github.com/user-attachments/assets/44352110-9431-4767-a92d-115d023c45c9">
 
-![Picture 7](https://github.com/user-attachments/assets/d3ca9923-b8c0-46c5-bdc7-a71f8c75013c)
-
-
-github.com/user-attachments/assets/18f01059-96af-4457-b864-af4fbd0b3b4c)
 
 ## 1.4. Data Collection and Preparation
 
