@@ -24,6 +24,8 @@ VAE and CNN performed well, identifying the fault types accurately. GAN was capa
 
 Digital Twins are virtual models of physical machines or systems that respond in real-time based on data input sampled from their physical counterparts. They can be applied to any process where an input condition results in a change in behavior. The main desirable use of a digital twin is that it can simulate potential system faults without them physically occurring. This allows users to mitigate these issues before they actually happen. This can be achieved by training algorithms to monitor the behavioral trends of the system. With growing advancements in the field of Internet of Things (IoT) and Artificial Intelligence (AI), digital twins are able to react to incoming data faster and with higher accuracy.
 
+![Picture 3](https://github.com/user-attachments/assets/1aeca8c9-9c8e-4715-ab78-71e2ba0f0794)
+
 ## 2.2. Assisted Fault Diagnosis - Case Study [2]
 
 This case study is labeled “A Digital-Twin-Assisted Fault Diagnosis Using Deep Transfer Learning.” Within the study, a digital twin for a production line is simulated and provided with live data from the physical twin. PLCs are used to aggregate and transfer the data into the virtual world. The conditional response for both twins was then piped through diagnosis models to interpret whether a fault has occurred or not. In the analysis, fault detection accuracies were compared for when the digital twin did help (98%) and for when it didn’t help (74%). This clearly indicates a benefit to utilizing digital twins in a system.
